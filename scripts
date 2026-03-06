@@ -2,6 +2,6 @@ local TeleportService = game:GetService("TeleportService")
 local Players = game:GetService("Players")
 
 local placeId = game.PlaceId
-local jobId = "6830cec9-95d4-4837-9a2b-f5ae7ec29906"
+local jobId = "332918da-7ebf-4134-bdd4-2bb3db477deb"
 
 TeleportService:TeleportToPlaceInstance(placeId, jobId, Players.LocalPlayer)
